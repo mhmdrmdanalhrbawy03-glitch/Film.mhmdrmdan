@@ -1,0 +1,205 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Cairo',sans-serif;
+    }
+
+    body{
+    background:linear-gradient(135deg,#050505,#111827,#000);
+    color:#fff;
+    height:100vh;
+    overflow:hidden;
+    }
+
+    #intro,
+    #movie,
+    #ending{
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    text-align:center;
+    padding:20px;
+
+    }
+
+    #intro h3{
+
+    font-size:25px;
+    color:#ffd700;
+    margin-bottom:15px;
+
+    }
+
+    #intro h1{
+
+    font-size:55px;
+    margin-bottom:10px;
+
+    }
+
+    #intro h2{
+
+    font-size:35px;
+    margin-bottom:20px;
+
+    }
+
+    .title{
+
+    font-size:70px;
+    font-weight:bold;
+    color:#ffd700;
+    text-shadow:0 0 25px gold;
+    margin-bottom:20px;
+
+    animation:zoom 2s infinite alternate;
+
+    }
+
+    @keyframes zoom{
+
+    from{
+
+    transform:scale(1);
+
+    }
+
+    to{
+
+    transform:scale(1.08);
+
+    }
+
+    }
+
+    #intro p{
+
+    font-size:24px;
+    margin-bottom:40px;
+
+    }
+
+    button{
+
+    background:#ffd700;
+    color:#000;
+    border:none;
+    padding:15px 35px;
+    font-size:22px;
+    border-radius:12px;
+    cursor:pointer;
+    transition:.4s;
+
+    }
+
+    button:hover{
+
+    background:white;
+    transform:scale(1.08);
+
+    }
+
+    .scene{
+
+    max-width:900px;
+    animation:fade 1s;
+
+    }
+
+    .scene h1{
+
+    font-size:55px;
+    margin-bottom:30px;
+    color:#ffd700;
+
+    }
+
+    .scene p{
+
+    font-size:30px;
+    line-height:2;
+
+    }
+
+    .controls{
+
+    margin-top:50px;
+
+    }
+
+    #ending h1{
+
+    font-size:60px;
+    margin:20px;
+
+    }
+
+    #ending h2{
+
+    font-size:35px;
+    color:#ffd700;
+
+    }
+
+    #ending p{
+
+    font-size:28px;
+
+    }
+
+    @keyframes fade{
+
+    from{
+
+    opacity:0;
+    transform:translateY(40px);
+
+    }
+
+    to{
+
+    opacity:1;
+    transform:translateY(0);
+
+    }
+
+    }
+
+    @media(max-width:768px){
+
+    .title{
+
+    font-size:45px;
+
+    }
+
+    #intro h1{
+
+    font-size:35px;
+
+    }
+
+    .scene h1{
+
+    font-size:34px;
+
+    }
+
+    .scene p{
+
+    font-size:22px;
+
+    }
+
+    button{
+
+    font-size:18px;
+
+    }
+
+    }
+}
